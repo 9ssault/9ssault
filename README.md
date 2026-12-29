@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/banner.jpg" width="880" alt=""></p>
 
-# assault
+  # assault
 
 `C++` · `Python` · `JavaScript` · `HTML`
 
